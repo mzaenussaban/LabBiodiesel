@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Lab Maya Biodiesel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="login">
+      <div class="card">
+        <div class="logo">⚗️</div>
+        <div class="mu">Projek PIPAS • SMK WIKRAMA BOGOR</div>
+        <h2>Login Praktikum Lab Maya</h2>
+        <p class="mu">
+          Masukkan identitas siswa sebelum masuk ke simulasi
+          <b>Pembuatan Biodiesel dari Minyak Jelantah</b>.
+        </p>
+        <label>Nama Lengkap Siswa *</label><input id="nm" /> <label>NIS *</label
+        ><input id="ni" inputmode="numeric" /> <label>Rombel / Kelas *</label
+        ><input id="rb" />
+        <p id="le" class="mu" style="color: var(--bad)"></p>
+        <button class="p" style="width: 100%" id="go">
+          Masuk ke Laboratorium Maya ▸
+        </button>
+        <p class="mu" style="margin-top: 10px">
+          Nama, NIS, dan nilai akhir tercatat di tabel rekap pada perangkat ini.
+          <a href="#" id="rc0" style="color: var(--br)">Lihat rekap</a>
+        </p>
+      </div>
+    </section>
+
+    <div id="app" class="hide">
+      <header>
+        <div>
+          <h1>Pembuatan Biodiesel dari Minyak Jelantah</h1>
+          <div class="mu" style="color: inherit; opacity: 0.85" id="who"></div>
+        </div>
+        <div class="r">
+          <span id="ffa" class="pill" style="color: var(--ink)"></span>
+          <span id="sc"></span><button id="bk3">🥼 K3 & APD</button
+          ><button id="bgd">📖 Panduan</button
+          ><button id="bmf">🌱 Manfaat</button
+          ><button id="brc">📊 Rekap</button>
+        </div>
+      </header>
+      <nav id="nav"></nav>
+      <div class="warn">
+        <b>Mode simulasi virtual:</b> metanol toksik &amp; mudah terbakar; KOH
+        dan H₂SO₄ korosif. Gunakan sebagai media belajar dengan pengawasan guru.
+      </div>
+      <main>
+        <aside class="card">
+          <div class="rh">
+            <div>
+              <h3>Rak Alat &amp; Bahan</h3>
+              <div class="mu">Seret ke meja atau klik gunakan</div>
+            </div>
+            <div class="cnt"><b>17</b><br />Item</div>
+          </div>
+          <div id="rack"></div>
+          <div class="mu k3h">KONTROL KESELAMATAN LAB</div>
+          <div class="two">
+            <button id="bapd">🥼 Cek APD</button><button id="bhd"></button>
+          </div>
+        </aside>
+        <section class="card" style="padding: 0; overflow: hidden">
+          <div class="bh">
+            <h3 id="stt"></h3>
+            <div>
+              <span class="pill" id="vent"></span>
+              <button id="rst">↺ Reset</button>
+            </div>
+          </div>
+          <div id="msg"></div>
+          <div id="bench">
+            <div id="fl"></div>
+            <div class="pills" id="pl"></div>
+          </div>
+          <div id="cz"></div>
+          <div id="tc" class="steps"></div>
+          <div id="sb">
+            <span id="st2"></span><button class="p" id="fin"></button>
+          </div>
+        </section>
+        <aside class="card">
+          <div class="tabs">
+            <button data-t="m" class="a">🧭 Petunjuk</button
+            ><button data-t="i">🔬 Info Alat</button
+            ><button data-t="l">📋 Log</button>
+          </div>
+          <div id="tp"></div>
+        </aside>
+      </main>
+      <section id="manfaat">
+        <h2>🌱 Manfaat Biodiesel dari Minyak Jelantah</h2>
+        <p class="mu">
+          Mengapa praktikum ini penting? Biodiesel mengubah limbah dapur menjadi
+          energi yang berguna.
+        </p>
+        <div class="grid">
+          <div class="card">
+            <b>♻️</b>
+            <h3>Memanfaatkan limbah</h3>
+            <span class="mu"
+              >Minyak jelantah yang biasanya dibuang diolah menjadi bahan bakar
+              bernilai guna.</span
+            >
+          </div>
+          <div class="card">
+            <b>🌍</b>
+            <h3>Emisi lebih rendah</h3>
+            <span class="mu"
+              >Gas buang lebih sedikit partikulat, CO, dan hidrokarbon dibanding
+              solar fosil.</span
+            >
+          </div>
+          <div class="card">
+            <b>🔄</b>
+            <h3>Energi terbarukan</h3>
+            <span class="mu"
+              >Berasal dari minyak nabati sehingga dapat diproduksi kembali dan
+              mengurangi impor solar.</span
+            >
+          </div>
+          <div class="card">
+            <b>💧</b>
+            <h3>Menjaga air &amp; tanah</h3>
+            <span class="mu"
+              >Mencegah minyak bekas mencemari saluran air dan menyumbat
+              pipa.</span
+            >
+          </div>
+          <div class="card">
+            <b>⚙️</b>
+            <h3>Pelumasan mesin baik</h3>
+            <span class="mu"
+              >Angka setana tinggi dan sifat pelumas membantu mesin diesel
+              berjalan halus.</span
+            >
+          </div>
+          <div class="card">
+            <b>💰</b>
+            <h3>Bernilai ekonomi</h3>
+            <span class="mu"
+              >Membuka peluang wirausaha daur ulang dan sumber energi mandiri di
+              sekolah maupun desa.</span
+            >
+          </div>
+          <div class="card">
+            <b>🧴</b>
+            <h3>Gliserol berguna</h3>
+            <span class="mu"
+              >Hasil samping dapat diolah menjadi sabun, kosmetik, atau bahan
+              industri.</span
+            >
+          </div>
+          <div class="card">
+            <b>🧪</b>
+            <h3>Belajar sains nyata</h3>
+            <span class="mu"
+              >Melatih konsep reaksi kimia, keselamatan kerja, dan kimia
+              hijau.</span
+            >
+          </div>
+        </div>
+      </section>
+    </div>
+    <dialog id="dlg"></dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
